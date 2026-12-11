@@ -1,0 +1,12 @@
+{
+  "ingredients": {},
+  "category_densities": {
+    "liquid": 1.0,
+    "oil": 0.91,
+    "flour_powder": 0.56,
+    "spice_powder": 0.48,
+    "grain_legume": 0.82,
+    "dairy_paste": 1.05,
+    "sugar_sweetener": 0.85
+  }
+}
