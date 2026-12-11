@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "description": "Turkish culinary and daily-meal unit dictionary mapping human expressions to SI units (g, ml), countable pass-through units, and vague units.",
+    "notes": "Density and piece weights belong in a separate ingredients.json file; this dictionary is strictly ingredient-independent."
+  },
+  "mass_to_g": {
+    "g": {
+      "value": 1.0,
+      "explanation": "Standart uluslararası kütle birimi (1 gram)."
+    },
+    "kg": {
+      "value": 1000.0,
+      "explanation": "1 kilogram = 1000 gram."
+    },
+    "mg": {
+      "value": 0.001,
+      "explanation": "1 miligram = 0.001 gram."
+    }
+  },
+  "volume_to_ml": {
+    "ml": {
+      "value": 1.0,
+      "range_ml": [1.0, 1.0],
+      "explanation": "Standart uluslararası hacim birimi (1 mililitre)."
+    },
+    "litre": {
+      "value": 1000.0,
+      "range_ml": [1000.0, 1000.0],
+      "explanation": "1 litre = 1000 mililitre."
+    },
+    "su bardağı": {
+      "value": 200.0,
+      "range_ml": [190.0, 220.0],
+      "explanation": "Klasik Türk mutfağı standart su bardağı (200 ml)."
+    },
+    "su bardağından 1 parmak az": {
+      "value": 175.0,
+      "range_ml": [165.0, 185.0],
+      "explanation": "Standart su bardağının üstten 1 parmak (~25 ml) eksik hali."
+    },
+    "su bardağından 2 parmak az": {
+      "value": 150.0,
+      "range_ml": [140.0, 160.0],
+      "explanation": "Standart su bardağının üstten 2 parmak (~50 ml) eksik hali."
+    },
+    "su bardağından 1 parmak fazla": {
+      "value": 225.0,
+      "range_ml": [215.0, 235.0],
+      "explanation": "1 su bardağı + yaklaşık 1 parmak (~25 ml) ek hacim."
+    },
+    "su bardağından 2 parmak fazla": {
+      "value": 250.0,
+      "range_ml": [240.0, 260.0],
+      "explanation": "1 su bardağı + yaklaşık 2 parmak (~50 ml) ek hacim."
+    },
+    "çay bardağı": {
+      "value": 100.0,
+      "range_ml": [95.0, 125.0],
+      "source": "TÜBER / Dr. Oetker TR standart Türk mutfağı ölçüsü",
+      "explanation": "Klasik ince belli Türk çay bardağı (100 ml; yarım su bardağı)."
+    },
+    "küçük çay bardağı": {
+      "value": 90.0,
+      "range_ml": [80.0, 100.0],
+      "source": "Türk mutfağı pratik ölçüsü",
+      "explanation": "Küçük ince belli çay bardağı (~90 ml)."
+    },
+    "büyük çay bardağı": {
+      "value": 135.0,
+      "range_ml": [125.0, 150.0],
+      "source": "Paşabahçe Ajda / büyük çay bardağı standardı",
+      "explanation": "Ajda / büyük boy çay bardağı (~135 ml)."
+    },
+    "çay bardağından 1 parmak az": {
+      "value": 85.0,
+      "range_ml": [75.0, 95.0],
+      "source": "Klasik çay bardağı (100 ml) - 1 parmak (~15 ml)",
+      "explanation": "Klasik çay bardağının üstten 1 parmak eksik hali (~85 ml)."
+    },
+    "çay bardağından 2 parmak az": {
+      "value": 70.0,
+      "range_ml": [60.0, 80.0],
+      "source": "Klasik çay bardağı (100 ml) - 2 parmak (~30 ml)",
+      "explanation": "Klasik çay bardağının üstten 2 parmak eksik hali (~70 ml)."
+    },
+    "çay bardağından 2 parmak fazla": {
+      "value": 130.0,
+      "range_ml": [120.0, 140.0],
+      "source": "Klasik çay bardağı (100 ml) + 2 parmak (~30 ml)",
+      "explanation": "1 klasik çay bardağı + yaklaşık 2 parmak ek hacim (~130 ml)."
+    },
+    "türk kahve fincanı": {
+      "value": 75.0,
+      "range_ml": [65.0, 85.0],
+      "explanation": "Standart Türk kahvesi fincanı (~75 ml)."
+    },
+    "fincan": {
+      "value": 100.0,
+      "range_ml": [75.0, 150.0],
+      "explanation": "Genel fincan ölçüsü (kahve/çay fincanı arası ortalama ~100 ml)."
+    },
+    "kupa": {
+      "value": 250.0,
+      "range_ml": [230.0, 300.0],
+      "explanation": "Standart kupa bardak (~250 ml)."
+    },
+    "yemek kaşığı": {
+      "value": 12.5,
+      "range_ml": [10.0, 15.0],
+      "source": "TÜBER / Dr. Oetker TR (ev tipi 10 ml, uluslararası tbsp 15 ml)",
+      "explanation": "Türk mutfağı yemek / çorba kaşığı (ev tipi 10 ml, uluslararası 15 ml; orta değer 12.5 ml)."
+    },
+    "tatlı kaşığı": {
+      "value": 5.0,
+      "range_ml": [5.0, 7.5],
+      "source": "TÜBER / Dr. Oetker TR / Türk mutfağı standardı",
+      "explanation": "Standart Türk tatlı kaşığı (5 ml; uluslararası 'teaspoon' karşılığıdır)."
+    },
+    "çay kaşığı": {
+      "value": 2.5,
+      "range_ml": [2.0, 2.5],
+      "source": "TÜBER / Türk mutfağı ince belli çay kaşığı standardı",
+      "explanation": "Geleneksel küçük Türk çay kaşığı (~2.5 ml; uluslararası tsp'nin yarısıdır)."
+    },
+    "kepçe": {
+      "value": 100.0,
+      "range_ml": [100.0, 125.0],
+      "source": "Türk mutfağı ev tipi çorba kepçesi standardı",
+      "explanation": "1 standart ev tipi çorba / tencere servis kepçesi (~100 ml)."
+    },
+    "kase": {
+      "value": 250.0,
+      "range_ml": [200.0, 300.0],
+      "explanation": "1 standart çorba veya yoğurt kasesi (~250 ml)."
+    },
+    "küçük kase": {
+      "value": 150.0,
+      "range_ml": [120.0, 180.0],
+      "explanation": "Küçük boy / meze kasesi (~150 ml)."
+    },
+    "tabak": {
+      "value": 280.0,
+      "range_ml": [220.0, 350.0],
+      "explanation": "1 standart yemek tabağı porsiyon hacmi (~280 ml)."
+    },
+    "parmak": {
+      "value": 25.0,
+      "range_ml": [20.0, 30.0],
+      "explanation": "Standart bardak yüksekliğinde 1 parmak derinlik (~25 ml)."
+    },
+    "tutam": {
+      "value": 0.6,
+      "range_ml": [0.4, 1.0],
+      "explanation": "Başparmak, işaret ve orta parmakla alınan bir tutam (~0.6 ml; baharat/tuzda ~0.3-0.7 g)."
+    },
+    "çimdik": {
+      "value": 0.4,
+      "range_ml": [0.25, 0.6],
+      "explanation": "Başparmak ve işaret parmağı ucuyla alınan bir çimdik / fiske (~0.4 ml; tuzda ~0.4-0.5 g)."
+    },
+    "damla": {
+      "value": 0.05,
+      "range_ml": [0.04, 0.06],
+      "explanation": "1 sıvı damlası (yaklaşık 20 damla = 1 ml)."
+    }
+  },
+  "countable_units": {
+    "adet": "Tekil sayılabilir parça (ağırlığı malzemeye göre ingredients.json içinden çözülür).",
+    "diş": "Sarımsak vb. tekil parça birimi (ör. 1 diş sarımsak ~4 g).",
+    "dilim": "Ekmek, limon, peynir vb. kesilmiş dilim birimi.",
+    "demet": "Maydanoz, dereotu, nane gibi yeşillik bağı.",
+    "dal": "Yeşillik veya taze ot tek dalı.",
+    "sap": "Taze soğan, kereviz, ıspanak sapı birimi.",
+    "yaprak": "Defne, asma, marul, ıspanak yaprağı birimi.",
+    "baş": "Bütün soğan, sarımsak, lahana vb. baş birimi.",
+    "göbek": "Marul / göbek salata birimi.",
+    "parça": "Kesilmiş et, peynir, sebze vb. parça birimi.",
+    "paket": "Standart ticari paket birimi (kabartma tozu 10 g, vanilya 5 g, makarna 500 g vb.).",
+    "poşet": "Tekli poşet / hazır karışım birimi.",
+    "kutu": "Konserve, krema veya süt kutusu birimi.",
+    "kavanoz": "Cam kavanoz ambalaj birimi.",
+    "şişe": "Şişe ambalaj birimi (soda 200 ml vb.).",
+    "konserve": "Standart konserve kutusu birimi.",
+    "avuç": "Bir avuç içi dolusu miktar (kuruyemişte ~30 g; malzemeye göre ingredients.json'dan çözülür).",
+    "kangal": "Sucuk vb. halka/kangal birimi.",
+    "çubuk": "Tarçın çubuğu, vanilya çubuğu vb. birimi.",
+    "kök": "Zencefil, kereviz vb. kök birimi.",
+    "kırık": "Kırık parça (ceviz/fındık vb.).",
+    "kalıp": "Kalıp peynir, tereyağı veya çikolata birimi.",
+    "top": "Top dondurma veya yuvarlak porsiyon birimi."
+  },
+  "vague_units": {
+    "göz kararı": "Kesin ölçüsü olmayan, aşçının alışkanlığına göre eklenen miktar (sayı uydurulmaz).",
+    "aldığı kadar": "Hamur/kıvam tutana kadar eklenen belirsiz miktar (sayı uydurulmaz).",
+    "yeteri kadar": "İhtiyaca göre eklenen belirsiz miktar (sayı uydurulmaz).",
+    "az miktar": "Çok az miktarda eklenen belirsiz ölçü.",
+    "biraz": "Yaklaşık küçük miktarda eklenen belirsiz ölçü.",
+    "kavanozu dolduracak kadar": "Kap hacmine bağlı belirsiz sıvı/turşu miktarı."
+  },
+  "unit_aliases": {
+    "gr": "g",
+    "gram": "g",
+    "gramlık": "g",
+    "kilo": "kg",
+    "kilogram": "kg",
+    "miligram": "mg",
+    "mililitre": "ml",
+    "lt": "litre",
+    "l": "litre",
+    "sb": "su bardağı",
+    "bardak": "su bardağı",
+    "su bardagi": "su bardağı",
+    "su bardaği": "su bardağı",
+    "su bardağından bir parmak az": "su bardağından 1 parmak az",
+    "su bardağından iki parmak az": "su bardağından 2 parmak az",
+    "su bardağından bir parmak fazla": "su bardağından 1 parmak fazla",
+    "su bardağından iki parmak fazla": "su bardağından 2 parmak fazla",
+    "su bardağı + 1 parmak": "su bardağından 1 parmak fazla",
+    "su bardağı + 2 parmak": "su bardağından 2 parmak fazla",
+    "su bardağı - 2 parmak": "su bardağından 2 parmak az",
+    "su bardağı - 2 parmak az": "su bardağından 2 parmak az",
+    "çb": "çay bardağı",
+    "cay bardagi": "çay bardağı",
+    "çay bardagi": "çay bardağı",
+    "çay bardağından bir parmak az": "çay bardağından 1 parmak az",
+    "çay bardağından iki parmak az": "çay bardağından 2 parmak az",
+    "türk kahvesi fincanı": "türk kahve fincanı",
+    "kahve fincanı": "türk kahve fincanı",
+    "yk": "yemek kaşığı",
+    "çorba kaşığı": "yemek kaşığı",
+    "kaşık": "yemek kaşığı",
+    "yemek kaşık": "yemek kaşığı",
+    "yemek kasigi": "yemek kaşığı",
+    "tk": "tatlı kaşığı",
+    "tatlı kaşık": "tatlı kaşığı",
+    "tatl kaşığı": "tatlı kaşığı",
+    "tatli kasigi": "tatlı kaşığı",
+    "çk": "çay kaşığı",
+    "çay kaşık": "çay kaşığı",
+    "cay kasigi": "çay kaşığı",
+    "çorba kasesi": "kase",
+    "fiske": "çimdik",
+    "damladır": "damla",
+    "daml": "damla",
+    "ad": "adet",
+    "tane": "adet",
+    "dış": "diş",
+    "dis": "diş",
+    "yapra": "yaprak",
+    "goz karari": "göz kararı",
+    "aldigi kadar": "aldığı kadar",
+    "yeteri kadar": "yeteri kadar",
+    "yeterince": "yeteri kadar",
+    "az": "az miktar"
+  },
+  "modifiers": {
+    "silme": {
+      "factor": 0.85,
+      "explanation": "Kaşık/bardak hizasında düzlenmiş, tepeleme olmayan ölçü (x0.85)."
+    },
+    "tepeleme": {
+      "factor": 1.35,
+      "explanation": "Kaşık üzerinde tepe oluşturacak kadar dolu ölçü (x1.35)."
+    },
+    "dolusu": {
+      "factor": 1.30,
+      "explanation": "Tamamen ağzına kadar dolu kaşık veya kap (x1.30)."
+    },
+    "dolu": {
+      "factor": 1.25,
+      "explanation": "Bolca doldurulmuş ölçü (x1.25)."
+    },
+    "yarım": {
+      "factor": 0.5,
+      "explanation": "Yarım ölçü (x0.50)."
+    },
+    "çeyrek": {
+      "factor": 0.25,
+      "explanation": "Çeyrek ölçü (x0.25)."
+    },
+    "küçük": {
+      "factor": 0.75,
+      "explanation": "Küçük boy parça veya kap (x0.75)."
+    },
+    "orta": {
+      "factor": 1.0,
+      "explanation": "Standart orta boy parça veya kap (x1.00)."
+    },
+    "büyük": {
+      "factor": 1.30,
+      "explanation": "Büyük boy parça veya kap (x1.30)."
+    },
+    "ince": {
+      "factor": 0.80,
+      "explanation": "İnce dilim veya ince sap (x0.80)."
+    },
+    "kalın": {
+      "factor": 1.25,
+      "explanation": "Kalın dilim veya kalın parça (x1.25)."
+    }
+  },
+  "size_only_units": {
+    "küçük boy": ["adet", "küçük"],
+    "orta boy": ["adet", "orta"],
+    "büyük boy": ["adet", "büyük"],
+    "küçük": ["adet", "küçük"],
+    "orta": ["adet", "orta"],
+    "büyük": ["adet", "büyük"]
+  },
+  "turkish_number_words": {
+    "çeyrek": 0.25,
+    "yarım": 0.5,
+    "buçuk": 0.5,
+    "bir": 1.0,
+    "bi": 1.0,
+    "bir buçuk": 1.5,
+    "iki": 2.0,
+    "iki buçuk": 2.5,
+    "üç": 3.0,
+    "dört": 4.0,
+    "beş": 5.0,
+    "altı": 6.0,
+    "yedi": 7.0,
+    "sekiz": 8.0,
+    "dokuz": 9.0,
+    "on": 10.0
+  }
+}
