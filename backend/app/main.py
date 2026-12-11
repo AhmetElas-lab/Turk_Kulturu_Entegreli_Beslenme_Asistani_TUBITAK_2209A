@@ -7,7 +7,7 @@ app = FastAPI(
     version="0.1.0"
 )
 
-# Mobil uygulamanın ve yerel istemcilerin rahat bağlanabilmesi için CORS ayarı
+# Enable CORS for local mobile/web clients during development
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
